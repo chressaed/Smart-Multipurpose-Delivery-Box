@@ -95,4 +95,4 @@ The GPIO assignments come from the sketch. Check the physical wiring, supply rat
 
 ## Prototype limitations
 
-This cardboard prototype is intended for supervised indoor demonstrations. It does not provide weather protection or temperature control. The sketch also accepts local serial commands for lock testing and uses `client.setInsecure()` for Telegram. These features limit its suitability for unattended use.
+This cardboard prototype is intended for supervised indoor demonstrations. It does not provide weather protection or temperature control. The sketch also accepts local serial commands for lock testing and uses `client.setInsecure()` for Telegram.
