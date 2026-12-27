@@ -32,9 +32,7 @@ At start-up, the ESP32 sets both relays to the locked state and zeroes the empty
 
 ### 2. Delivery and collection
 
-When a courier arrives, the owner sends `/open_food` or `/open_parcel`. The ESP32 activates only the selected relay for about 2.6 seconds, including two beeps. The courier opens the released door, places the item inside and closes the door by hand. The owner uses the same command to collect the item later.
-
-The relay resets on a timer. The prototype has no door-position sensor, so the LCD cannot confirm that a door has physically closed.
+Couriers place deliveries into the appropriate compartment through the anti-theft side deposit doors. The shape of each door is designed to restrict access to items already stored inside. This allows deliveries to be made without requiring the homeowner to be present or remotely unlock the box. For collection, the authorised homeowner sends /open_food or /open_parcel through Telegram. The ESP32 activates the corresponding relay for approximately 2.6 seconds, temporarily releasing the selected front retrieval door.
 
 ### 3. Automatic food alerts
 
